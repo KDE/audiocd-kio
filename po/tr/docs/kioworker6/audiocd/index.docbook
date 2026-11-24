@@ -128,7 +128,7 @@
 >CD</acronym
 > bulmaya çalışır; ancak başarısız olursa veya birden çok <acronym
 >CD</acronym
-> sürücünüz varsa bu seçeneği denemek isteyebilirsiniz. Yapılandırma iletişim kutusunun bunun için öntanımlı bir değer ayarlamanıza izin verdiğini unutmayın.</para>
+> sürücünüz varsa bu seçeneği denemek isteyebilirsiniz. Yapılandırma iletişim kutusunun bunun için varsayılan bir değer ayarlamanıza izin verdiğini unutmayın.</para>
 </listitem>
 </varlistentry>
 
@@ -145,7 +145,7 @@
 >=<parameter
 >Parça %{number}</parameter
 ></userinput
->. Yapılandırma iletişim kutusunun bu seçenek için öntanımlı bir değer ayarlamanıza izin verdiğini unutmayın. Boş bir dizi olarak ayarlarsanız hiçbir dosyanın görünmeyeceğine dair bir uyarı gösterilir.</para>
+>. Yapılandırma iletişim kutusunun bu seçenek için varsayılan bir değer ayarlamanıza izin verdiğini unutmayın. Boş bir dizi olarak ayarlarsanız hiçbir dosyanın görünmeyeceğine dair bir uyarı gösterilir.</para>
 </listitem>
 </varlistentry>
 
@@ -162,7 +162,7 @@
 >=<parameter
 >%{albumartist} %{albumtitle}</parameter
 ></userinput
->. Yapılandırma iletişim kutusunun bu seçenek için öntanımlı bir değer ayarlamanıza izin verdiğini unutmayın.</para>
+>. Yapılandırma iletişim kutusunun bu seçenek için varsayılan bir değer ayarlamanıza izin verdiğini unutmayın.</para>
 </listitem>
 </varlistentry>
 
@@ -179,7 +179,7 @@
 >=<parameter
 >niceLevel=10</parameter
 ></userinput
->. Yapılandırma iletişim kutusunun bu seçenek için öntanımlı bir değer ayarlamanıza izin verdiğini unutmayın.</para>
+>. Yapılandırma iletişim kutusunun bu seçenek için varsayılan bir değer ayarlamanıza izin verdiğini unutmayın.</para>
 </listitem>
 </varlistentry>
 
@@ -218,7 +218,7 @@
 >Düzey 2</term>
 <listitem>
 <para
->Öntanımlı. Yalnızca mükemmel bir çıkarmanın kabul edileceğini belirtir.</para>
+>Varsayılan. Yalnızca mükemmel bir çıkarmanın kabul edileceğini belirtir.</para>
 </listitem>
 </varlistentry>
 </variablelist>
@@ -256,7 +256,7 @@
 > çalarını kullanarak kendi parça listelerinizi gönderebilirsiniz.</para>
 
 <para
->Öntanımlı olarak audiocd, en iyisini seçmeye çalışır.</para>
+>Varsayılan olarak audiocd, en iyisini seçmeye çalışır.</para>
 </listitem>
 </varlistentry>
 </variablelist>

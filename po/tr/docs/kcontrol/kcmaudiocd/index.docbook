@@ -123,7 +123,7 @@
 ></term>
 <listitem>
 <para
->Öntanımlı ayar, ortamın hatalarını asla atlamamaktır. Sonuçların yüksek kalitesini sağlamak için bu gereklidir.</para>
+>Varsayılan ayar, ortamın hatalarını asla atlamamaktır. Sonuçların yüksek kalitesini sağlamak için bu gereklidir.</para>
 </listitem>
 </varlistentry>
 
@@ -332,7 +332,7 @@
 <listitem>
 
 <para
->Ayrıca öntanımlı olan <guilabel
+>Ayrıca varsayılan olan <guilabel
 >Ortalama bit hızı</guilabel
 >’nı veya <guilabel
 >En yüksek bit hızı</guilabel
@@ -404,7 +404,7 @@
 </listitem>
 <listitem>
 <para
->Opus, öntanımlı olan değişken bit hızıyla (<guilabel
+>Opus, varsayılan olan değişken bit hızıyla (<guilabel
 >Ortalama değişken bit hızı</guilabel
 >) çalışırken daha verimlidir. Nispeten yavaş bir bağlantı üzerinden düşük gecikmeli iletim gerektiğinde, kısıtlı değişken bit hızı (<guilabel
 >Kısıtlı değişken bit hızı</guilabel
@@ -482,7 +482,7 @@
 </listitem>
 <listitem>
 <para
->Alternatif değişken olarak bit hızı kullanılabilir. Öntanımlı olan <guilabel
+>Alternatif değişken olarak bit hızı kullanılabilir. Varsayılan olan <guilabel
 >Ortalama bit hızı</guilabel
 > veya <guilabel
 >En yüksek bit hızı</guilabel
