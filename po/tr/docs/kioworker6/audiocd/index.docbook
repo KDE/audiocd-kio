@@ -145,7 +145,7 @@
 >=<parameter
 >Parça %{number}</parameter
 ></userinput
->. Yapılandırma iletişim kutusunun bu seçenek için varsayılan bir değer ayarlamanıza izin verdiğini unutmayın. Boş bir dizi olarak ayarlarsanız hiçbir dosyanın görünmeyeceğine dair bir uyarı gösterilir.</para>
+>. Yapılandırma iletişim kutusunun bu seçenek için varsayılan bir değer ayarlamanıza izin verdiğini unutmayın. Boş bir dizge olarak ayarlarsanız hiçbir dosyanın görünmeyeceğine dair bir uyarı gösterilir.</para>
 </listitem>
 </varlistentry>
 
