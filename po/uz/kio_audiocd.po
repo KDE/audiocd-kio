@@ -1,0 +1,109 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kio_audiocd\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: audiocd.cpp:119
+#, kde-format
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: audiocd.cpp:120
+#, kde-format
+msgid "Full CD"
+msgstr "Töliq CD"
+
+#: audiocd.cpp:417 audiocd.cpp:421 audiocd.cpp:489 audiocd.cpp:506
+#: audiocd.cpp:684 audiocd.cpp:782 audiocd.cpp:784 audiocd.cpp:790
+#, kde-format
+msgid "CDDB Information"
+msgstr "CDDB maʼlumotlari"
+
+#: audiocd.cpp:460
+#, kde-format
+msgid ""
+"You cannot specify a host with this protocol. Please use the audiocd:/ "
+"format instead."
+msgstr ""
+"Uşbu protokol bilan xostni körsata olmaysiz. Buning örniga audiocd:/ "
+"formatidan foydalaning."
+
+#: audiocd.cpp:896
+#, kde-format
+msgctxt "The URL does not include a device name"
+msgid "Missing device specification"
+msgstr "Qurilma tavsifi yetişmayapti"
+
+#: audiocd.cpp:906
+#, kde-format
+msgid ""
+"Device does not have read permissions for this account.  Check the read "
+"permissions on the device."
+msgstr ""
+"Qurilmada uşbu hisob uçun öqiş ruxsatlari yöq. Qurilmadagi öqiş ruxsatlarini "
+"tekşiring."
+
+#: audiocd.cpp:910
+#, kde-format
+msgid ""
+"Device does not have write permissions for this account.  Check the write "
+"permissions on the device."
+msgstr ""
+"Qurilmada uşbu hisob uçun yoziş ruxsatlari yöq. Qurilmadagi yoziş "
+"ruxsatlarini tekşiring."
+
+#: audiocd.cpp:916
+#, kde-format
+msgid ""
+"Unknown error.  If you have a cd in the drive try running cdparanoia -vsQ as "
+"yourself (not root). Do you see a track list? If not, make sure you have "
+"permission to access the CD device. If you are using SCSI emulation "
+"(possible if you have an IDE CD writer) then make sure you check that you "
+"have read and write permissions on the generic SCSI device, which is "
+"probably /dev/sg0, /dev/sg1, etc.. If it still does not work, try typing "
+"audiocd:/?device=/dev/sg0 (or similar) to tell kio_audiocd which device your "
+"CD-ROM is."
+msgstr ""
+"Nomaʼlum xato. Agar diskovodda CD bölsa, öz nomingizdan (root emas) "
+"cdparanoia -vsQ buyruğini işga tuşirib köring. Treklar röyxatini "
+"köryapsizmi? Agar yöq bölsa, CD qurilmasiga kiriş ruxsatingiz borligiga "
+"işonç hosil qiling. Agar SCSI emulyatsiyasidan foydalanayotgan bölsangiz "
+"(IDE CD yozuvçingiz bölsa mumkin), umumiy SCSI qurilmasida (ehtimol /dev/"
+"sg0, /dev/sg1 va hokazo) öqiş va yoziş ruxsatlaringiz borligini tekşiring. "
+"Agar hali ham işlamasa, kio_audiocd ga CD-ROM qaysi qurilma ekanligini aytiş "
+"uçun audiocd:/?device=/dev/sg0 (yoki şunga öxşaş) deb yozib köring."
+
+#: audiocd.cpp:994
+#, kde-format
+msgid "AudioCD: Disk damage detected on this track, risk of data corruption."
+msgstr ""
+"AudioCD: Uşbu trekda disk şikastlanişi aniqlandi, maʼlumotlar buzilişi xavfi "
+"bor."
+
+#: audiocd.cpp:1001
+#, kde-format
+msgid "Error reading audio data for %1 from the CD"
+msgstr "CD dan %1 uçun audio maʼlumotlarni öqişda xato"
+
+#: audiocd.cpp:1011 audiocd.cpp:1089
+#, kde-format
+msgid "Could not read %1: encoding failed"
+msgstr "%1 ni öqib bölmadi: kodlaş amalga oşmadi"
+
+#: audiocd.cpp:1220
+#, kde-format
+msgid "Track %1"
+msgstr "Trek %1"
