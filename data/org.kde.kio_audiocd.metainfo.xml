@@ -48,6 +48,7 @@
   <name xml:lang="tr">KIO AudioCD</name>
   <name xml:lang="ug">KIO  ئۈن CD</name>
   <name xml:lang="uk">KIO AudioCD</name>
+  <name xml:lang="uz">KIO AudioCD</name>
   <name xml:lang="zh-CN">KIO AudioCD</name>
   <name xml:lang="zh-TW">KIO AudioCD</name>
   <summary>Integration of audio CDs with KDE applications</summary>
@@ -80,6 +81,7 @@
   <summary xml:lang="sv">Integrering av ljud-cd-skivor med KDE-program</summary>
   <summary xml:lang="tr">Ses CD’lerinin KDE uygulamalarıyla tümleşimi</summary>
   <summary xml:lang="uk">Інтеграція звукових компакт-дисків з програмами KDE</summary>
+  <summary xml:lang="uz">Audio CD larni KDE ilovalari bilan integratsiya qiliş</summary>
   <summary xml:lang="zh-CN">KDE 应用程序的音频 CD 集成</summary>
   <summary xml:lang="zh-TW">KDE 應用程式的音訊 CD 整合</summary>
   <description>
@@ -113,6 +115,7 @@
     <p xml:lang="sv">KIO ljud-cd är en I/O-arbetare som gör det möjligt för program medvetna om KIO (såsom Dolphin eller K3b) att komma åt ljud- och cd-text på ljud-cd-skivor. Den tillåter transparent konvertering av ljuddata till populära format med drag och släpp, och har en inställningsmodul tillgänglig i systeminställningarna under sektionen "Anslutna enheter".</p>
     <p xml:lang="tr">KIO AudioCD, KIO uyumlu uygulamaların (Dolphin veya k3b gibi) ses kompakt disklerindeki ses ve CD metin verisine erişmesini sağlayan bir KIO işçisidir. Ses verisinin popüler biçimlere saydam bir şekilde sürükle ve bırak dönüşümüne izin verir ve “Bağlı Aygıtlar” bölümünde bulunan bir yapılandırma Sistem Ayarları modülüne sahiptir.</p>
     <p xml:lang="uk">KIO AudioCD — обробник введення-виведення, який уможливлює для заснованих на KIO програм (зокрема Dolphin або k3b) отримувати доступ до звукових та текстових даних на компакт-дисках. За його допомогою можна простим перетягуванням зі скиданням перетворювати звукові дані у один із популярних форматів. Передбачено спеціальний модуль налаштовування «Системних параметрів», пункт якого розташовано у розділі «З'єднані пристрої».</p>
+    <p xml:lang="uz">KIO AudioCD — bu KIO ni qöllab-quvvatlovçi ilovalarga (masalan, Dolphin yoki k3b) audio kompakt-disklardagi audio va CD matn maʼlumotlariga kiriş imkonini beruvçi KIO işçi. U audio maʼlumotlarni sudrab taşlaş orqali maşhur formatlarga ötkaziş imkonini beradi va «Ulangan qurilmalar» bölimida Tizim moslamalari moduliga ega.</p>
     <p xml:lang="zh-CN">KIO Audio CD 是一个 KIO 工作程序，它能够让支持 KIO 的程序 (如 Dolphin 和 k3b) 访问音频CD 上的音轨和 CD text 数据。它允许通过透明的方式将音频数据拖放转换成常见的音频格式，其配置位于系统设置的“已连接的设备”类别中。</p>
     <p xml:lang="zh-TW">KIO AudioCD 是個可以讓支援 KIO 的應用程式（例如 Dolphin 或 k3b）存取音樂和音樂光碟上的 CD 文字資料的 KIO worker。它允許透明性的將音樂資料拖拉轉換成熱門的格式，並包含一個位於「連線裝置」區塊的系統設定模組。</p>
   </description>
@@ -163,6 +166,7 @@
       <caption xml:lang="sv">KIO ljud-cd Inställningsfönster</caption>
       <caption xml:lang="tr">KIO AudioCD yapılandırması penceresi</caption>
       <caption xml:lang="uk">Вікно налаштувань KIO AudioCD</caption>
+      <caption xml:lang="uz">KIO AudioCD moslama oynasi</caption>
       <caption xml:lang="zh-CN">KIO AudioCD 配置窗口</caption>
       <caption xml:lang="zh-TW">KIO AudioCD 設定視窗</caption>
       <image type="source" width="1107" height="861">https://userbase.kde.org/images.userbase/f/fd/Kio_audiocd_screen.png</image>
