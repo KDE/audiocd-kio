@@ -5,13 +5,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: audiocd_encoder_vorbis\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-11-06 21:18+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -82,25 +83,25 @@ msgstr "&Kodējuma metode"
 #: encodervorbisconfig.ui:32
 #, kde-format
 msgid "Bi&trate based"
-msgstr "Balstīta bi&tātrumā"
+msgstr "Pēc bi&tātruma"
 
 #. i18n: ectx: property (text), widget (QRadioButton, vorbis_enc_quality)
 #: encodervorbisconfig.ui:39
 #, kde-format
 msgid "&Quality based"
-msgstr "Balstīta &kvalitātē"
+msgstr "Pēc &kvalitātes"
 
 #. i18n: ectx: property (title), widget (QGroupBox, vorbis_bitrate_settings)
 #: encodervorbisconfig.ui:55
 #, kde-format
 msgid "Vorbis Bitrate Settings"
-msgstr "„Vorbis“ bitātrums iestatījumi"
+msgstr "„Vorbis“ bitātruma iestatījumi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_set_vorbis_max_br)
 #: encodervorbisconfig.ui:67
 #, kde-format
 msgid "Ma&ximal bitrate:"
-msgstr "M&aksimālais bitātrums"
+msgstr "M&aksimālais bitātrums:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_vorbis_max_br)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_vorbis_min_br)
@@ -214,13 +215,13 @@ msgstr "350 kb/s"
 #: encodervorbisconfig.ui:247
 #, kde-format
 msgid "A&verage bitrate:"
-msgstr "&Vidējais bitātrums"
+msgstr "&Vidējais bitātrums:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_set_vorbis_min_br)
 #: encodervorbisconfig.ui:260
 #, kde-format
 msgid "M&inimal bitrate:"
-msgstr "M&inimālais  bitātrums"
+msgstr "M&inimālais bitātrums:"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, vorbis_quality_settings)
 #: encodervorbisconfig.ui:315
@@ -229,7 +230,7 @@ msgid ""
 "You can set the quality of the encoded stream here. A higher value implies a "
 "higher quality but encodes slower."
 msgstr ""
-"Šeit varat iestatīt kodētās plūsmas kvalitāti. Jo augstāka vērtība jo "
+"Šeit varat iestatīt kodētās plūsmas kvalitāti. Jo augstāka vērtība, jo "
 "augstāka kvalitāte, bet kodēšana notiks lēnāk."
 
 #. i18n: ectx: property (title), widget (QGroupBox, vorbis_quality_settings)
@@ -242,7 +243,7 @@ msgstr "„Vorbis“ &kvalitātes iestatījums"
 #: encodervorbisconfig.ui:346
 #, kde-format
 msgid "Higher is better but slower"
-msgstr "Augstāka ir labāka, bet lēnāka."
+msgstr "Augstāka ir labāka, bet lēnāka"
 
 #. i18n: ectx: property (title), widget (QGroupBox, GroupBox193)
 #: encodervorbisconfig.ui:368
@@ -259,7 +260,7 @@ msgid ""
 "this information automatically via the Internet. Look at the <i>\"CDDB "
 "Retrieval\"</i> control module for details."
 msgstr ""
-"Datnes galvenai pievienot skaņdarba aprakstu. Tas atskaņošanas programmai "
+"Pievienot skaņdarba aprakstu datnes galvenei. Tas atskaņošanas programmai "
 "atvieglos papildu informācijas iegūšanu par šo skaņdarbu. Šo informāciju "
 "varat saņemt automātiski no interneta. Lai uzzinātu vairāk, aplūkojiet "
 "<i>„CDDB izgūšana“</i> vadības moduli."

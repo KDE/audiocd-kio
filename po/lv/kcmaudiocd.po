@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmaudiocd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-20 00:51+0000\n"
-"PO-Revision-Date: 2024-08-27 12:31+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -25,7 +26,7 @@ msgstr ""
 #: audiocdconfig.ui:42
 #, kde-format
 msgid "&General"
-msgstr "&Pamata"
+msgstr "&Vispārīgi"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, ec_enable_check)
 #: audiocdconfig.ui:56
@@ -67,7 +68,7 @@ msgstr "Zemākā"
 #: audiocdconfig.ui:159
 #, kde-format
 msgid "Normal"
-msgstr "Normāla"
+msgstr "Parasta"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: audiocdconfig.ui:172
@@ -93,7 +94,7 @@ msgstr "Albuma nosaukums"
 #: audiocdconfig.ui:233 audiocdconfig.ui:483 audiocdconfig.ui:689
 #, kde-format
 msgid "The following macros will be expanded:"
-msgstr "Sekojošās makrokomandas izvērsīs:"
+msgstr "Tiks izvērstas šādas makrokomandas:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel20)
 #. i18n: ectx: property (text), widget (QLabel, textLabel11)
@@ -175,7 +176,7 @@ msgstr "Atlase:"
 #: audiocdconfig.ui:384
 #, kde-format
 msgid "Replace with:"
-msgstr "Aizvietot ar:"
+msgstr "Aizstāt ar:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, example)
 #. i18n: ectx: property (text), widget (QLabel, exampleOutput)
@@ -192,9 +193,9 @@ msgid ""
 "Regular expression used on all file names. For example using selection \" \" "
 "and replace with \"_\" would replace all the spaces with underlines.\n"
 msgstr ""
-"Visiem datņu nosaukumiem pielietojama regulārā izteiksme. Piemēram, kā "
-"izvēli izmantojot „ “, bet aizstājēju „_“, programma aizvietos visas "
-"atstarpes ar apakšsvītrām.\n"
+"Visiem datņu nosaukumiem lietojama regulārā izteiksme. Piemēram, kā izvēli "
+"izmantojot „ “, bet aizstājēju „_“, programma aizstās visas atstarpes ar "
+"apakšsvītrām.\n"
 
 #. i18n: ectx: property (text), widget (QLabel, inputlabel)
 #: audiocdconfig.ui:418

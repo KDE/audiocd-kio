@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_audiocd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-08-27 16:29+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -83,14 +84,14 @@ msgid ""
 "CD-ROM is."
 msgstr ""
 "Nezināma kļūda. Ja diskdzinī ir ievietots kompaktdisks, tad mēģiniet palaist "
-"„cdparanoia -vsQ“ kā jūs pats (nevis saknes lietotājs). Vai redzat celiņu "
-"sarakstu? Ja neredzat, tad pārliecinieties, ka jums ir tiesības piekļūt "
-"diskdzinim. Ja izmantojat SCSI emulāciju (iespējams, ja jums ir IDE CD "
-"rakstīšanas ierīcei), tad pārliecinieties, ka jums ir lasīšanas un "
+"„cdparanoia -vsQ“ ar savu lietotāju (nevis kā saknes lietotājs). Vai redzat "
+"celiņu sarakstu? Ja neredzat, tad pārliecinieties, ka jums ir tiesības "
+"piekļūt diskdzinim. Ja izmantojat SCSI emulāciju (iespējams, ja jums ir IDE "
+"CD rakstīšanas ierīce), tad pārliecinieties, ka jums ir lasīšanas un "
 "rakstīšanas atļaujas vispārīgām SCSI ierīcēm, kas visticamāk ir „/dev/sg0“, "
 "„/dev/sg1“ u.tml. Ja komanda joprojām nedarbojas, pamēģiniet ierakstīt "
-"audiocd:/?device=/dev/sg0 (vai līdzīgu), lai „kio_audiocd“ pateiktu, kura ir "
-"CD-ROM ierīce."
+"audiocd:/?device=/dev/sg0 (vai līdzīgu), lai norādītu „kio_audiocd“, kura "
+"ierīce ir CD-ROM."
 
 #: audiocd.cpp:994
 #, kde-format
@@ -102,7 +103,7 @@ msgstr ""
 #: audiocd.cpp:1001
 #, kde-format
 msgid "Error reading audio data for %1 from the CD"
-msgstr "Kļūda nolasot „%1“ audio datus no CD"
+msgstr "Kļūda, lasot „%1“ audio datus no CD"
 
 #: audiocd.cpp:1011 audiocd.cpp:1089
 #, kde-format
