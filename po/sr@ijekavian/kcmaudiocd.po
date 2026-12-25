@@ -3,13 +3,14 @@
 # Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2006, 2010, 2012, 2016, 2017.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2009, 2010.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmaudiocd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-20 00:51+0000\n"
-"PO-Revision-Date: 2017-09-28 17:59+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
@@ -29,19 +30,15 @@ msgstr "&Опште"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, ec_enable_check)
 #: audiocdconfig.ui:56
-#, fuzzy, kde-format
-#| msgid ""
-#| "If you uncheck this option, the slave will not try to use error "
-#| "correction which can be useful for reading damaged CDs. However, this "
-#| "feature can be problematic in some cases, so you can switch it off here."
+#, kde-format
 msgid ""
 "If you uncheck this option, the KIO worker will not try to use error "
 "correction which can be useful for reading damaged CDs. However, this "
 "feature can be problematic in some cases, so you can switch it off here."
 msgstr ""
-"Ако искључите ову опцију уређај неће покушати исправљање грешака, која може "
-"бити корисна за читање оштећених ЦД‑ова. Међутим, понекад ова могућност може "
-"бити проблематична, па је овдје можете искључити."
+"Ако искључите ову опцију, У/И захват неће покушати исправљање грешака, које "
+"може бити корисно за читање оштећених ЦД‑ова. Међутим, понекад ова могућност "
+"може бити проблематична, па је овдје можете искључити."
 
 #. i18n: ectx: property (text), widget (QCheckBox, ec_enable_check)
 #: audiocdconfig.ui:59
@@ -205,7 +202,7 @@ msgid ""
 "and replace with \"_\" would replace all the spaces with underlines.\n"
 msgstr ""
 "Регуларни изрази који се користе на свим именима фајлова. Нпр. са избором "
-"„ “ и замјеном „_“ заменили бисте све размаке подвлаком.\n"
+"„ “ и замјеном „_“ замијенили бисте све размаке подвлаком.\n"
 
 #. i18n: ectx: property (text), widget (QLabel, inputlabel)
 #: audiocdconfig.ui:418
@@ -223,7 +220,7 @@ msgstr "Излаз:"
 #: audiocdconfig.ui:458
 #, kde-format
 msgid "Example"
-msgstr "Пример"
+msgstr "Примјер"
 
 #. i18n: ectx: property (title), widget (QGroupBox, fileNameGroupBox)
 #: audiocdconfig.ui:474
@@ -277,22 +274,21 @@ msgid ""
 "This defines where files will appear in relation to the encoder root, you "
 "can use / to create subdirectories. E.g: %{albumartist}/%{albumtitle} "
 msgstr ""
-"<html>Одређује где ће фајлови бити смјештени, релативно према корјену "
+"<html>Одређује гдје ће фајлови бити смјештени, релативно према корјену "
 "кодера. Можете користити / за прављење потфасцикли, на примјер: <tt>"
 "%{albumartist}/%{albumtitle}</tt>.</html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, fileLocationGroupBox)
 #: audiocdconfig.ui:646
-#, fuzzy, kde-format
-#| msgid "Files Location"
+#, kde-format
 msgid "File &Location"
-msgstr "Локација фајлова"
+msgstr "&Локација фајла"
 
 #. i18n: ectx: property (text), widget (QCheckBox, fileLocationCheckBox)
 #: audiocdconfig.ui:664
 #, kde-format
 msgid "Use file location macros"
-msgstr ""
+msgstr "Користи макрое за локацију фајла"
 
 #. i18n: ectx: property (text), widget (QLineEdit, fileLocationLineEdit)
 #: audiocdconfig.ui:799
@@ -304,51 +300,3 @@ msgstr "%{albumtitle}/%{albumartist}"
 #, kde-format
 msgid "%1 Encoder"
 msgstr "Кодер %1|/|Кодер за $[аку %1]"
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Слободан Симић"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "slsimic@gmail.com"
-
-#~ msgid "KDE Audio CD IO Slave"
-#~ msgstr "КДЕ У/И захват за аудио ЦД‑ове"
-
-#~ msgid "Benjamin C. Meyer"
-#~ msgstr "Бенџамин К. Мејер"
-
-#~ msgid "Former Maintainer"
-#~ msgstr "Бивши одржавалац"
-
-#~ msgid "Carsten Duvenhorst"
-#~ msgstr "Карстен Дувенхорст"
-
-#~ msgid "Original Author"
-#~ msgstr "Првобитни аутор"
-
-#, fuzzy
-#~| msgid ""
-#~| "<h1>Audio CDs</h1> The Audio CD IO-Slave enables you to easily create "
-#~| "wav, MP3 or Ogg Vorbis files from your audio CD-ROMs or DVDs. The slave "
-#~| "is invoked by typing <i>\"audiocd:/\"</i> in Konqueror's location bar. "
-#~| "In this module, you can configure encoding, and device settings. Note "
-#~| "that MP3 and Ogg Vorbis encoding are only available if KDE was built "
-#~| "with a recent version of the LAME or Ogg Vorbis libraries."
-#~ msgid ""
-#~ "<h1>Audio CDs</h1> The Audio CD IO-Slave enables you to easily create "
-#~ "wav, FLAC, MP3, Ogg Vorbis or Opus files from your audio CD-ROMs or DVDs. "
-#~ "The slave is invoked by typing <i>\"audiocd:/\"</i> in Dolphin's location "
-#~ "bar. In this module, you can configure encoding, and device settings. "
-#~ "Note that FLAC, MP3, Ogg Vorbis, and Opus encoding are only available if "
-#~ "the corresponding libraries (libFLAC for FLAC and libvorbis for Ogg) and "
-#~ "utilities (lame for MP3 and opus-tools for Opus) are installed in your "
-#~ "system."
-#~ msgstr ""
-#~ "<h1>Аудио ЦД‑ови</h1><p>У/И захват за аудио ЦД‑ове омогућава лако "
-#~ "стварање ВАВ, МП3 и ОГГ ворбис фајлова са ЦД‑РОМ‑а или ДВД‑а. Покреће се "
-#~ "куцањем <tt>audiocd:/</tt> у К‑освајачевој траци локације. У овом модулу "
-#~ "можете подесити кодирање и поставке уређаја. МП3 и ОГГ ворбис кодирање "
-#~ "могуће је само ако је КДЕ изграђен са новијом верзијом библиотека Лејм и "
-#~ "Ворбис.</p>"
