@@ -2,13 +2,14 @@
 # Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2010, 2012, 2017.
 # Slobodan Simic <slsimic@gmail.com>, 2007, 2008, 2009.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2009.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: audiocd_encoder_lame\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2017-09-28 17:59+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
@@ -145,7 +146,7 @@ msgstr "Укључи нископропусни филтер"
 #: audiocd_lame_encoder.kcfg:116
 #, kde-format
 msgid "Value of the cutoff frequency for the lowpass filter"
-msgstr "Вриједност фреквенције одсецања нископропусног филтера"
+msgstr "Вриједност фреквенције одсијецања нископропусног филтера"
 
 #. i18n: ectx: label, entry (enable_highpass), group (Lame)
 #: audiocd_lame_encoder.kcfg:121
@@ -157,7 +158,7 @@ msgstr "Укључи високопропусни филтер"
 #: audiocd_lame_encoder.kcfg:125
 #, kde-format
 msgid "Value of the cutoff frequency for the highpass filter"
-msgstr "Вриједност фреквенције одсецања високопропусног филтера"
+msgstr "Вриједност фреквенције одсијецања високопропусног филтера"
 
 #. i18n: ectx: label, entry (set_lpf_width), group (Lame)
 #: audiocd_lame_encoder.kcfg:130
@@ -204,7 +205,7 @@ msgstr "Ширина н&ископропусног филтера"
 #: encoderlameconfig.ui:68
 #, kde-format
 msgid "Apply &highpass filter below"
-msgstr "Примени &високопропусни филтер испод"
+msgstr "Примијени &високопропусни филтер испод"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_set_hpf_width)
 #: encoderlameconfig.ui:91
@@ -216,7 +217,7 @@ msgstr "Ширина ви&сокопропусног филтера"
 #: encoderlameconfig.ui:111
 #, kde-format
 msgid "Apply &lowpass filter above"
-msgstr "Примени &нископропусни филтер изнад"
+msgstr "Примијени &нископропусни филтер изнад"
 
 #. i18n: ectx: property (title), widget (QGroupBox, vbr_settings)
 #: encoderlameconfig.ui:150
@@ -498,10 +499,9 @@ msgstr "&Упиши ИД3 ознаку"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel4_2)
 #: encoderlameconfig.ui:620
-#, fuzzy, kde-format
-#| msgid "Bitrate:"
+#, kde-format
 msgid "Bi&trate:"
-msgstr "Битски проток:"
+msgstr "&Битски проток:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, kcfg_cbr_bitrate)
 #: encoderlameconfig.ui:633
@@ -523,23 +523,21 @@ msgstr "Битски проток:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_bitrate_constant)
 #: encoderlameconfig.ui:770
-#, fuzzy, kde-format
-#| msgid "Constant Bitrate"
+#, kde-format
 msgid "Co&nstant"
-msgstr "Константан битски проток"
+msgstr "Констан&тан"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_bitrate_variable)
 #: encoderlameconfig.ui:777
-#, fuzzy, kde-format
-#| msgid "Variable Bitrate"
+#, kde-format
 msgid "Variab&le"
-msgstr "Промјенљив битски проток"
+msgstr "Пром&јенљив"
 
 #. i18n: ectx: property (text), widget (QLabel, garfsLabel)
 #: encoderlameconfig.ui:787
 #, kde-format
 msgid "Audio channels:"
-msgstr ""
+msgstr "Аудио канали:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, kcfg_stereo)
 #: encoderlameconfig.ui:794
@@ -578,10 +576,9 @@ msgstr "моно"
 
 #. i18n: ectx: property (text), widget (QLabel, qualityLabel)
 #: encoderlameconfig.ui:821
-#, fuzzy, kde-format
-#| msgid "&Quality:"
+#, kde-format
 msgid "Quality:"
-msgstr "&Квалитет:"
+msgstr "Квалитет:"
 
 # >> @item:inrange Quality:
 #. i18n: ectx: property (text), widget (QLabel, TextLabel3_2)
@@ -596,9 +593,3 @@ msgstr "низак"
 #, kde-format
 msgid "High"
 msgstr "висок"
-
-#~ msgid "Constant bitrate"
-#~ msgstr "Константан битски проток"
-
-#~ msgid "Variable bitrate"
-#~ msgstr "Промјенљив битски проток"
